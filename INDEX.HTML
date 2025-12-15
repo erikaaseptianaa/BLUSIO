@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <title>BLUSIO Health App</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6f8;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 450px;
+            margin: 40px auto;
+            background: #ffffff;
+            padding: 25px;
+            border-radius: 16px;
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            text-align: center;
+            color: #5a3f32;
+            margin-bottom: 5px;
+        }
+
+        .subtitle {
+            text-align: center;
+            font-size: 14px;
+            color: #888;
+            margin-bottom: 25px;
+        }
+
+        .card {
+            background: #fafafa;
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 15px;
+        }
+
+        .card h2 {
+            font-size: 16px;
+            margin-bottom: 10px;
+            color: #444;
+        }
+
+        .value {
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .status {
+            margin-top: 8px;
+            display: inline-block;
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 13px;
+        }
+
+        .normal {
+            background: #c8e6c9;
+            color: #1b5e20;
+        }
+
+        .warning {
+            background: #ffe0b2;
+            color: #e65100;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 13px;
+        }
+
+        table th,
+        table td {
+            border-bottom: 1px solid #ddd;
+            padding: 8px;
+            text-align: center;
+        }
+
+        table th {
+            background: #f0f0f0;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            border: none;
+            border-radius: 12px;
+            background: #5a3f32;
+            color: #fff;
+            font-size: 15px;
+            cursor: pointer;
+            margin-top: 15px;
+        }
+
+        button:hover {
+            background: #4a3328;
+        }
+
+        footer {
+            text-align: center;
+            font-size: 12px;
+            color: #999;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Welcome BLUSIO</h1>
+        <div class="subtitle">Wear the Care. Track the Change.</div>
+
+        <!-- Detak Jantung -->
+        <div class="card">
+            <h2>Detak Jantung</h2>
+            <div class="value">78 bpm</div>
+            <span class="status normal">Normal</span>
+        </div>
+
+        <!-- Blood Pressure -->
+        <div class="card">
+            <h2>Blood Pressure</h2>
+            <div class="value">130 / 85 mmHg</div>
+            <span class="status warning">Waspada</span>
+        </div>
+
+        <!-- Riwayat Kesehatan -->
+        <div class="card">
+            <h2>Riwayat Kesehatan</h2>
+            <table>
+                <tr>
+                    <th>Tanggal</th>
+                    <th>Tekanan Darah</th>
+                    <th>Status</th>
+                </tr>
+                <tr>
+                    <td>10/06/2025</td>
+                    <td>125 / 80</td>
+                    <td>Normal</td>
+                </tr>
+                <tr>
+                    <td>11/06/2025</td>
+                    <td>130 / 85</td>
+                    <td>Waspada</td>
+                </tr>
+                <tr>
+                    <td>12/06/2025</td>
+                    <td>135 / 90</td>
+                    <td>Tinggi</td>
+                </tr>
+            </table>
+        </div>
+
+        <button onclick="alert('Data kesehatan berhasil disimpan')">
+            Simpan Data
+        </button>
+
+        <footer>
+            © 2025 BLUSIO Health Technology
+        </footer>
+    </div>
+
+</body>
+
+</html>
